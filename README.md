@@ -183,37 +183,6 @@ I am interested in opportunities where I can contribute to security operations, 
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in cybersecurity discussions, Blue Team collaboration, SOC projects, and learning opportunities.
-
-<p align="center">
-&#x20; <a href="[https://github.com/Kashif-Hussan](https://github.com/Kashif-Hussan)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-&#x20; </a>
-&#x20; <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">
-&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; </a>
-&#x20; <a href="mailto\:syedkashifh477@gmail.com">
-&#x20;   <img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />
-&#x20; </a>
-</p>
-
-<p align="center">
-&#x20;  <b>⚡ Stay Curious. Investigate Deeply. Defend Continuously.</b>
-</p>
-
-<p align="center">
-&#x20;  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=100\&section=footer)" width="100%" />
-</p>
-
-
-
-
-
-
-
-<!-- GITHUB ACTIVITY -->
 ## 📈 GitHub Activity
 
 <details>
@@ -227,10 +196,10 @@ I'm always interested in cybersecurity discussions, Blue Team collaboration, SOC
 
 <br>
 
-<!-- LET'S CONNECT -->
+
 ## 🤝 Let's Connect
 
-I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Threat Hunting**, **Cloud Security**, and **SOC Analyst opportunities**.
+I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Threat Hunting** and **SOC Analyst opportunities**.
 
 <br>
 

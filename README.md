@@ -2,7 +2,7 @@
 
 <p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=220&section=header&text=SOC%20ANALYST&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=60&descSize=15&animation=fadeIn" width="100%" /> </p>
 
-<h1 align="center">Hi, I'm YOUR NAME 👋</h1>
+<h1 align="center">Hi, I'm Kashif Hussan 👋</h1>
 
 <h3 align="center">SOC Analyst | Blue Team Practitioner | Cybersecurity Enthusiast</h3>
 
@@ -12,7 +12,7 @@
 
 <p align="center">   <code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT</code> </p>
 
-<p align="center">   <a href="https://github.com/YOUR_USERNAME">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="YOUR_LINKEDIN_URL">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:YOUR_EMAIL">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
+<p align="center">   <a href="https://github.com/Kashif-Hussan">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:YOUR_EMAIL">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
 ---
 
 ## 👨‍💻 About Me
@@ -79,7 +79,7 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 - Built a security monitoring dashboard.
 - Investigated suspicious authentication patterns.
 
-**Repository:** [View Project](https://github.com/Kashif-Hussan/RDP-Brute-Force-Detection)
+**Repository:** [View Project](https://github.com/Kashif-Hussan/RDP-BruteForce-Detection)
 
 ---
 
@@ -98,7 +98,7 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 - Explored SIEM ingestion and event analysis.
 - Practiced security event investigation.
 
-**Repository:** [View Project](https://github.com/Kashif-Hussan/YOUR_REPOSITORY)
+**Repository:** [View Project](https://github.com/Kashif-Hussan/Splunk-SIEM-Home-Lab)
 
 ---
 
@@ -143,7 +143,7 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 ## 🖥️ My SOC Home Lab Architecture
 
 <p align="center">
-&#x20; <img src="YOUR_ARCHITECTURE_IMAGE_URL" width="90%" alt="SOC Home Lab Architecture" />
+&#x20; <img src="https://github.com/Kashif-Hussan/Splunk-SIEM-Home-Lab/blob/main/architecture/B.%20lab-architecture.png?raw=true" width="90%" alt="Splunk-SIEM-Home-Lab Architecture" />
 </p>
 
 **Lab Environment:**
@@ -188,13 +188,13 @@ I am interested in opportunities where I can contribute to security operations, 
 I'm always interested in cybersecurity discussions, Blue Team collaboration, SOC projects, and learning opportunities.
 
 <p align="center">
-&#x20; <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20; <a href="[https://github.com/Kashif-Hussan](https://github.com/Kashif-Hussan)">
 &#x20;   <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
 &#x20; </a>
-&#x20; <a href="YOUR_LINKEDIN_URL">
+&#x20; <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">
 &#x20;   <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
 &#x20; </a>
-&#x20; <a href="mailto\:YOUR_EMAIL">
+&#x20; <a href="mailto\:syedkashifh477@gmail.com">
 &#x20;   <img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />
 &#x20; </a>
 </p>

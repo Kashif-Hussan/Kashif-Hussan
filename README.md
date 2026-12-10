@@ -301,3 +301,18 @@ Share the Learning.
 <p align="center">
 <sub>© 2026 | SOC Analyst Portfolio • Security Enthusiast • Always Learning</sub>
 </p>
+
+
+
+
+<!-- TOP WAVE -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:075985,100:0891B2&height=130&section=header" width="100%" />
+</p>
+
+<!-- YOUR README CONTENT HERE -->
+
+<!-- BOTTOM WAVE -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:075985,100:0891B2&height=130&section=footer" width="100%" />
+</p>

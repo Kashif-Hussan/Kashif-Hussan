@@ -1,23 +1,18 @@
 # 🛡️ SOC Analyst | Blue Team | Cybersecurity
 
-<p align="center">
-&#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=220&section=header&text=SOC%20ANALYST&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=220\&section=header\&text=SOC%20ANALYST\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
-</p>
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=220&section=header&text=SOC%20ANALYST&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=60&descSize=15&animation=fadeIn" width="100%" /> </p>
 
-<h1 align="center">Hi, I'm Kashif Hussan 👋</h1>
+<h1 align="center">Hi, I'm YOUR NAME 👋</h1>
 
 <h3 align="center">SOC Analyst | Blue Team Practitioner | Cybersecurity Enthusiast</h3>
 
-<p align="center">
-&#x20; <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Monitoring+Security+Events+%26+Investigating+Alerts;Building+SIEM+Detection+Use+Cases;Analyzing+Windows+Security+Logs;Learning+Incident+Response+%26+Threat+Hunting;Turning+Security+Telemetry+Into+Actionable+Insights](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Monitoring+Security+Events+%26+Investigating+Alerts;Building+SIEM+Detection+Use+Cases;Analyzing+Windows+Security+Logs;Learning+Incident+Response+%26+Threat+Hunting;Turning+Security+Telemetry+Into+Actionable+Insights)" />
-</p>
+<p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Monitoring+Security+Events+%26+Investigating+Alerts;Building+SIEM+Detection+Use+Cases;Analyzing+Windows+Security+Logs;Learning+Incident+Response+%26+Threat+Hunting;Turning+Security+Telemetry+Into+Actionable+Insights" /> </p>
 
-<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge\&labelColor=0D1117)" /> </p>
+<p align="center">   <img src="https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge&labelColor=0D1117" />   <img src="https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge&labelColor=0D1117" />   <img src="https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge&labelColor=0D1117" /> </p>
 
 <p align="center">   <code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT</code> </p>
 
-<p align="center">   <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     <img src="[https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github)" />   </a>   <a href="YOUR_LINKEDIN_URL">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   </a>   <a href="mailto\:YOUR_EMAIL">     <img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   </a> </p>
-
+<p align="center">   <a href="https://github.com/YOUR_USERNAME">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="YOUR_LINKEDIN_URL">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:YOUR_EMAIL">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
 ---
 
 ## 👨‍💻 About Me

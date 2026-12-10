@@ -305,14 +305,23 @@ Share the Learning.
 
 
 
-<!-- TOP WAVE -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:075985,100:0891B2&height=130&section=header" width="100%" />
-</p>
 
-<!-- YOUR README CONTENT HERE -->
 
-<!-- BOTTOM WAVE -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:075985,100:0891B2&height=130&section=footer" width="100%" />
+</p>
+
+
+
+
+
+
+<!-- ANIMATED CYBERSECURITY FOOTER -->
+
+<p align="center">
+  <img
+    src="./assets/soc-wave-animation.gif"
+    width="100%"
+    alt="Animated blue and cyan cybersecurity wave"
+  />
 </p>

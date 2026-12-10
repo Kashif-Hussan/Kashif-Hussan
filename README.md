@@ -1,42 +1,22 @@
-## Hi there 👋
-
-<!--
-**Kashif-Hussan/Kashif-Hussan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
-
 # 🛡️ SOC Analyst | Blue Team | Cybersecurity
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=220&section=header&text=SOC%20ANALYST&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=220\&section=header\&text=SOC%20ANALYST\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=220&section=header&text=SOC%20ANALYST&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=220\&section=header\&text=SOC%20ANALYST\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Security%20Operations%20%7C%20Threat%20Detection%20%7C%20Incident%20Response\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
+</p>
 
-\<h1 align="center">Hi, I'm YOUR NAME 👋\</h1>
+<h1 align="center">Hi, I'm Kashif Hussan 👋\</h1>
 
-\<h3 align="center">SOC Analyst | Blue Team Practitioner | Cybersecurity Enthusiast\</h3>
+<h3 align="center">SOC Analyst | Blue Team Practitioner | Cybersecurity Enthusiast</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Monitoring+Security+Events+%26+Investigating+Alerts;Building+SIEM+Detection+Use+Cases;Analyzing+Windows+Security+Logs;Learning+Incident+Response+%26+Threat+Hunting;Turning+Security+Telemetry+Into+Actionable+Insights](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Monitoring+Security+Events+%26+Investigating+Alerts;Building+SIEM+Detection+Use+Cases;Analyzing+Windows+Security+Logs;Learning+Incident+Response+%26+Threat+Hunting;Turning+Security+Telemetry+Into+Actionable+Insights)" />
-\</p>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge\&labelColor=0D1117)" /> \</p>
+<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-0891B2?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-2563EB?style=for-the-badge\&labelColor=0D1117)" />   \<img src="[https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/SIEM-SPLUNK-16A34A?style=for-the-badge\&labelColor=0D1117)" /> </p>
 
-\<p align="center">   \<code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT\</code> \</p>
+<p align="center">   <code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT\</code> </p>
 
-\<p align="center">   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">   <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     <img src="[https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github)" />   </a>   <a href="YOUR_LINKEDIN_URL">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   </a>   <a href="mailto\:YOUR_EMAIL">     <img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   </a> </p>
 
 ---
 
@@ -66,13 +46,13 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 
 ## 🚨 SOC Analyst Workflow
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/01-MONITOR-0E7490?style=for-the-badge](https://img.shields.io/badge/01-MONITOR-0E7490?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/02-DETECT-2563EB?style=for-the-badge](https://img.shields.io/badge/02-DETECT-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/03-INVESTIGATE-7C3AED?style=for-the-badge](https://img.shields.io/badge/03-INVESTIGATE-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/04-RESPOND-D97706?style=for-the-badge](https://img.shields.io/badge/04-RESPOND-D97706?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/05-DOCUMENT-15803D?style=for-the-badge](https://img.shields.io/badge/05-DOCUMENT-15803D?style=for-the-badge)" />
-\</p>
+<p align="center">
+&#x20;  <img src="[https://img.shields.io/badge/01-MONITOR-0E7490?style=for-the-badge](https://img.shields.io/badge/01-MONITOR-0E7490?style=for-the-badge)" />
+&#x20;  <img src="[https://img.shields.io/badge/02-DETECT-2563EB?style=for-the-badge](https://img.shields.io/badge/02-DETECT-2563EB?style=for-the-badge)" />
+&#x20;  <img src="[https://img.shields.io/badge/03-INVESTIGATE-7C3AED?style=for-the-badge](https://img.shields.io/badge/03-INVESTIGATE-7C3AED?style=for-the-badge)" />
+&#x20;  <img src="[https://img.shields.io/badge/04-RESPOND-D97706?style=for-the-badge](https://img.shields.io/badge/04-RESPOND-D97706?style=for-the-badge)" />
+&#x20;  <img src="[https://img.shields.io/badge/05-DOCUMENT-15803D?style=for-the-badge](https://img.shields.io/badge/05-DOCUMENT-15803D?style=for-the-badge)" />
+</p>
 
 | SOC Activity  | Practical Focus                                         |
 | ------------- | ------------------------------------------------------- |
@@ -104,7 +84,7 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 - Built a security monitoring dashboard.
 - Investigated suspicious authentication patterns.
 
-**Repository:** [View Project](https://github.com/YOUR_USERNAME/RDP-Brute-Force-Detection)
+**Repository:** [View Project](https://github.com/Kashif-Hussan/RDP-Brute-Force-Detection)
 
 ---
 
@@ -123,7 +103,7 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 - Explored SIEM ingestion and event analysis.
 - Practiced security event investigation.
 
-**Repository:** [View Project](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
+**Repository:** [View Project](https://github.com/Kashif-Hussan/YOUR_REPOSITORY)
 
 ---
 
@@ -131,45 +111,45 @@ My hands-on cybersecurity practice focuses on building isolated security labs, c
 
 ### SIEM & Security Monitoring
 
-\<p>
-\<img src="[https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=65A637](https://img.shields.io/badge/Splunk-000000?style=for-the-badge\&logo=splunk\&logoColor=65A637)" />
-\<img src="[https://img.shields.io/badge/SPL-172554?style=for-the-badge](https://img.shields.io/badge/SPL-172554?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Security%20Monitoring-0E7490?style=for-the-badge](https://img.shields.io/badge/Security%20Monitoring-0E7490?style=for-the-badge)" />
-\</p>
+<p>
+<img src="[https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=65A637](https://img.shields.io/badge/Splunk-000000?style=for-the-badge\&logo=splunk\&logoColor=65A637)" />
+<img src="[https://img.shields.io/badge/SPL-172554?style=for-the-badge](https://img.shields.io/badge/SPL-172554?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Security%20Monitoring-0E7490?style=for-the-badge](https://img.shields.io/badge/Security%20Monitoring-0E7490?style=for-the-badge)" />
+</p>
 
 ### Endpoint Detection & Analysis
 
-\<p>
-\<img src="[https://img.shields.io/badge/Sysmon-2563EB?style=for-the-badge](https://img.shields.io/badge/Sysmon-2563EB?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=for-the-badge&logo=windows](https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=for-the-badge\&logo=windows)" />
-\<img src="[https://img.shields.io/badge/Event%20Viewer-334155?style=for-the-badge](https://img.shields.io/badge/Event%20Viewer-334155?style=for-the-badge)" />
-\</p>
+<p>
+<img src="[https://img.shields.io/badge/Sysmon-2563EB?style=for-the-badge](https://img.shields.io/badge/Sysmon-2563EB?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=for-the-badge&logo=windows](https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=for-the-badge\&logo=windows)" />
+<img src="[https://img.shields.io/badge/Event%20Viewer-334155?style=for-the-badge](https://img.shields.io/badge/Event%20Viewer-334155?style=for-the-badge)" />
+</p>
 
 ### Networking & Operating Systems
 
-\<p>
-\<img src="[https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows)" />
-\<img src="[https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge\&logo=virtualbox)" />
-\</p>
+<p>
+<img src="[https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
+<img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows)" />
+<img src="[https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)" />
+<img src="[https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge\&logo=virtualbox)" />
+</p>
 
 ### Security Frameworks & Concepts
 
-\<p>
-\<img src="[https://img.shields.io/badge/MITRE%20ATT%26CK-E34F26?style=for-the-badge](https://img.shields.io/badge/MITRE%20ATT%26CK-E34F26?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Incident%20Response-7C3AED?style=for-the-badge](https://img.shields.io/badge/Incident%20Response-7C3AED?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Threat%20Hunting-0891B2?style=for-the-badge](https://img.shields.io/badge/Threat%20Hunting-0891B2?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Log%20Analysis-15803D?style=for-the-badge](https://img.shields.io/badge/Log%20Analysis-15803D?style=for-the-badge)" />
-\</p>
+<p>
+<img src="[https://img.shields.io/badge/MITRE%20ATT%26CK-E34F26?style=for-the-badge](https://img.shields.io/badge/MITRE%20ATT%26CK-E34F26?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Incident%20Response-7C3AED?style=for-the-badge](https://img.shields.io/badge/Incident%20Response-7C3AED?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Threat%20Hunting-0891B2?style=for-the-badge](https://img.shields.io/badge/Threat%20Hunting-0891B2?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Log%20Analysis-15803D?style=for-the-badge](https://img.shields.io/badge/Log%20Analysis-15803D?style=for-the-badge)" />
+</p>
 
 ---
 
 ## 🖥️ My SOC Home Lab Architecture
 
-\<p align="center">
-&#x20; \<img src="YOUR_ARCHITECTURE_IMAGE_URL" width="90%" alt="SOC Home Lab Architecture" />
-\</p>
+<p align="center">
+&#x20; <img src="YOUR_ARCHITECTURE_IMAGE_URL" width="90%" alt="SOC Home Lab Architecture" />
+</p>
 
 **Lab Environment:**
 
@@ -212,22 +192,22 @@ I am interested in opportunities where I can contribute to security operations, 
 
 I'm always interested in cybersecurity discussions, Blue Team collaboration, SOC projects, and learning opportunities.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+&#x20; <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20;   <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
+&#x20; </a>
+&#x20; <a href="YOUR_LINKEDIN_URL">
+&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; </a>
+&#x20; <a href="mailto\:YOUR_EMAIL">
+&#x20;   <img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />
+&#x20; </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>⚡ Stay Curious. Investigate Deeply. Defend Continuously.\</b>
-\</p>
+<p align="center">
+&#x20;  <b>⚡ Stay Curious. Investigate Deeply. Defend Continuously.</b>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+&#x20;  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=100\&section=footer)" width="100%" />
+</p>

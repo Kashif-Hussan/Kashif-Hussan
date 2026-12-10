@@ -206,3 +206,98 @@ I'm always interested in cybersecurity discussions, Blue Team collaboration, SOC
 <p align="center">
 &#x20;  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:102A43,100:06B6D4\&height=100\&section=footer)" width="100%" />
 </p>
+
+
+
+
+
+
+
+<!-- GITHUB ACTIVITY -->
+## 📈 GitHub Activity
+
+<details>
+<summary><b>🗓️ Explore recent project updates and contributions</b></summary>
+
+<br>
+
+![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0b1220&color=38bdf8&line=6366f1&point=22d3ee&area=true&hide_border=true)
+
+</details>
+
+<br>
+
+<!-- LET'S CONNECT -->
+## 🤝 Let's Connect
+
+I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Threat Hunting**, **Cloud Security**, and **SOC Analyst opportunities**.
+
+<br>
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-334155?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=firefox&logoColor=white" />
+</a>
+
+</p>
+
+<br>
+
+<p align="center">
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<strong>📧 YOUR_EMAIL@gmail.com</strong>
+</a>
+</p>
+
+<p align="center">
+📍 Based in India &nbsp; • &nbsp; 🌍 Open to Remote Opportunities
+</p>
+
+<br>
+
+---
+
+<p align="center">
+🛡️
+</p>
+
+<p align="center">
+<i>
+<strong>Build the Environment.</strong>
+Follow the Evidence.
+<strong>Validate the Detection.</strong>
+Share the Learning.
+</i>
+</p>
+
+<br>
+
+<p align="center">
+<a href="#top">⬆️ Back to Top</a>
+</p>
+
+<br>
+
+<!-- PROFESSIONAL FOOTER -->
+<p align="center">
+<img src="https://img.shields.io/badge/BLUE%20TEAM-DEFEND%20%7C%20DETECT%20%7C%20RESPOND-0B84F3?style=flat-square" />
+<img src="https://img.shields.io/badge/THREAT%20HUNTING-CONTINUOUS%20INVESTIGATION-6366F1?style=flat-square" />
+<img src="https://img.shields.io/badge/DETECTION%20ENGINEERING-SPLUNK%20%7C%20SIEM-0891B2?style=flat-square" />
+</p>
+
+<p align="center">
+<sub>© 2026 | SOC Analyst Portfolio • Security Enthusiast • Always Learning</sub>
+</p>

@@ -12,7 +12,7 @@
 
 <p align="center">   <code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT</code> </p>
 
-<p align="center">   <a href="https://github.com/Kashif-Hussan">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:YOUR_EMAIL">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
+<p align="center">   <a href="https://github.com/Kashif-Hussan">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:syedkashifh477@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
 ---
 
 ## 👨‍💻 About Me
@@ -205,15 +205,15 @@ I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Thre
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<a href="https://www.linkedin.com/in/kashif-hussan-syed-1925612b4L/">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:syedkashifh477@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-334155?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/Kashif-Hussan">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
@@ -226,7 +226,7 @@ I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Thre
 <br>
 
 <p align="center">
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:syedkashifh477@gmail.com">
 <strong>📧 YOUR_EMAIL@gmail.com</strong>
 </a>
 </p>

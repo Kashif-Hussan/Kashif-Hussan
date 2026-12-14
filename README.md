@@ -226,7 +226,7 @@ I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Thre
 
 <p align="center">
 <a href="mailto:syedkashifh477@gmail.com">
-<strong>📧 YOUR_EMAIL@gmail.com</strong>
+<strong>📧 syedkashifh477@gmail.com</strong>
 </a>
 </p>
 

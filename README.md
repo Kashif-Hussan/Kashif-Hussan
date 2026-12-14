@@ -13,7 +13,6 @@
 <p align="center">   <code>MONITOR → DETECT → INVESTIGATE → RESPOND → DOCUMENT</code> </p>
 
 <p align="center">   <a href="https://github.com/Kashif-Hussan">     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />   </a>   <a href="www.linkedin.com/in/kashif-hussan-syed-1925612b4L">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:syedkashifh477@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
----
 
 ## 👨‍💻 About Me
 
@@ -190,7 +189,7 @@ I am interested in opportunities where I can contribute to security operations, 
 
 <br>
 
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0b1220&color=38bdf8&line=6366f1&point=22d3ee&area=true&hide_border=true)
+![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Kashif-Hussan&bg_color=0b1220&color=38bdf8&line=6366f1&point=22d3ee&area=true&hide_border=true)
 
 </details>
 
@@ -217,7 +216,7 @@ I'm interested in **Blue Team Collaboration**, **Detection Engineering**, **Thre
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://github.com/Kashif-Hussan/Kashif-Hussan">
 <img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=firefox&logoColor=white" />
 </a>
 
